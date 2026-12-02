@@ -18,6 +18,10 @@ With the details open (click any figure or the chevron):
 
 ![The warmth row with details open: four tiles answering Cache paying off?, How full is this chat?, Next message cost? and Should I keep it warm?](docs/details.png)
 
+With the details open and keep-warm off. From half full, a callout at the bottom suggests compacting, coloured by how full the chat is:
+
+![Details open with keep-warm off: 1h, 3h and 6h keep-warm buttons in the last tile, and an amber callout "Getting big: compacting now is cheaper than later" with a Compact button](docs/details-keep-warm-off.png)
+
 These are the Claude desktop app with the band at full width, in dark mode. If yours looks different, it is almost always one of these:
 
 - **Claude Code version.** Built and tested on Claude Code 2.1.331. An older app may skip parts it does not know (icons, text sizes, the ring) or draw them plainly. Update the desktop app first.
