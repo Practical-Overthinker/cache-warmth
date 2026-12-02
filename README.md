@@ -4,6 +4,29 @@ A pane beside the chat that shows whether the session's prompt cache is still wa
 
 The pane uses the same style as the band: the warmth status and draining bar at the top, then three figures in columns (context, re-cache, session cost), then short sections for the next step, keep-warm and token counts.
 
+## How it should look
+
+Collapsed, above the prompt box:
+
+![The collapsed warmth row: flame, Warm and ten amber dots, then left 59m, context 508k, next msg $0.20, a Keep warm button and a down chevron](docs/collapsed.png)
+
+Collapsed, with keep-warm on:
+
+![The collapsed warmth row with an amber "Kept warm till 16:18" pill in place of the Keep warm button](docs/collapsed-keep-warm.png)
+
+With the details open (click any figure or the chevron):
+
+![The warmth row with details open: four tiles answering Cache paying off?, How full is this chat?, Next message cost? and Should I keep it warm?](docs/details.png)
+
+These are the Claude desktop app with the band at full width, in dark mode. If yours looks different, it is almost always one of these:
+
+- **Claude Code version.** Built and tested on Claude Code 2.1.331. An older app may skip parts it does not know (icons, text sizes, the ring) or draw them plainly. Update the desktop app first.
+- **Desktop app vs terminal.** The flame, snowflake and context ring are drawn as images only in the desktop app. The terminal shows ● ◐ ✻ and a quarter-circle glyph instead, and its buttons look like `[ Keep warm ]`.
+- **Band width.** With 90 columns or more the four tiles sit in one row. Narrower (a side panel open, a small window) they form a 2×2 grid. The side pane (`/cache-warm`) stacks them.
+- **Light mode.** The amber, green and red are fixed colours, so they read a little differently on a light background.
+- **The ring's colour** follows how full the chat is: green with room to spare, pale amber at half full, amber at 70%, red from 85%.
+- **The keep-warm pill** reads *Keep warm* until you switch it on, then *✓ Kept warm till HH:MM* in amber.
+
 **Warmth row.** One quiet row sits above the prompt box once the chat has sent its first message: an icon, a status word and ten dots, then the time left. A flame and amber dots while the cache is **Warm**; a paler flame and fewer dots while it is **Cooling**; a grey snowflake and no lit dots once it is **Cold**. The dots go out one by one as the TTL runs down, and the time turns into a live m:ss countdown in the last minutes. On desktop the icons are drawn as SVG; the terminal shows ● ◐ ✻ instead.
 
 Beside the dots, small labels sit over their figures: time **left** (or **cold for**), **context** size and the **next msg** cost. On the right are a keep-warm pill (**Keep warm** when off; **✓ Kept warm till 16:37** when on, which turns it off) and a large ▾ / ▴ chevron. Clicking the state or any figure also opens or closes the details: four tiles right under the row (cache, context, next message, next step). The side pane (`/cache-warm`) shows the same, with the raw token counts and the keep-warm switch.
