@@ -1222,7 +1222,7 @@ export const register: Register = (on, options) => {
     )
     const open = isOpen ? (
       <Box flexDirection="column" paddingTop={1}>
-        {details(els, $, s, k, now, limits, e.props.bodyColumns >= 70 ? 'row' : 'grid')}
+        {details(els, $, s, k, now, limits, e.props.bodyColumns >= 90 ? 'row' : 'grid')}
       </Box>
     ) : null
     if (hold === null) {

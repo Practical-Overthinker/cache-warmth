@@ -1,6 +1,6 @@
 {
   "name": "cache-warmth",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "author": { "name": "Practical-Overthinker" },
   "description": "Shows whether the prompt cache is warm, what your next message costs warm or cold, and helps you keep it warm, compact or start fresh; holds a cold send on a cache tax card.",
   "types": "./types/index.d.ts",
