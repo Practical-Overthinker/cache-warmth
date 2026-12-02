@@ -1126,12 +1126,12 @@ export const register: Register = (on, options) => {
     // indents them alike and they line up on the left.
     const segment = (id: string, name: string, value: string) => (
       <Box flexDirection="column" alignItems="flex-start" flexShrink={0}>
-        <Button key={`band-seg-${id}-label`} label={isOpen ? 'Hide details' : 'Show details'} plain onPress={toggle}>
+        <Button key={`band-seg-${id}-label`} plain onPress={toggle}>
           <Text dimColor size="caption">
             {name}
           </Text>
         </Button>
-        <Button key={`band-seg-${id}`} label={isOpen ? 'Hide details' : 'Show details'} plain onPress={toggle}>
+        <Button key={`band-seg-${id}`} plain onPress={toggle}>
           <Text weight="medium" tabular>
             {value}
           </Text>
@@ -1190,7 +1190,7 @@ export const register: Register = (on, options) => {
             ) : (
               <Text color={w.color}>{w.glyph}</Text>
             )}
-            <Button key="band-seg-state" label={isOpen ? 'Hide details' : 'Show details'} plain onPress={toggle}>
+            <Button key="band-seg-state" plain onPress={toggle}>
               {w.isCold ? (
                 <Text dimColor weight="semibold">
                   {w.word}
@@ -1214,7 +1214,7 @@ export const register: Register = (on, options) => {
         </Box>
         <Box gap={2} alignItems="center" flexShrink={0}>
           {pill}
-          <Button key="band-details" label={isOpen ? 'Hide details' : 'Show details'} plain onPress={toggle}>
+          <Button key="band-details" plain onPress={toggle}>
             <Text size="title">{isOpen ? '▲' : '▼'}</Text>
           </Button>
         </Box>
