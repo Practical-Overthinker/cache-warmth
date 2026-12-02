@@ -1,0 +1,13 @@
+{
+  "name": "cache-warmth",
+  "owner": {
+    "name": "Practical-Overthinker"
+  },
+  "description": "Shows whether the Claude Code prompt cache is warm, what your next message costs warm or cold, and helps you keep it warm, compact or start fresh.",
+  "plugins": [
+    {
+      "name": "cache-warmth",
+      "source": "./"
+    }
+  ]
+}

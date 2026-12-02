@@ -1,0 +1,50 @@
+{
+  "name": "cache-warmth",
+  "version": "0.3.0",
+  "author": { "name": "Practical-Overthinker" },
+  "description": "Shows whether the prompt cache is warm, what your next message costs warm or cold, and helps you keep it warm, compact or start fresh; holds a cold send on a cache tax card.",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "ttl": {
+      "title": "Cache TTL",
+      "type": "string",
+      "description": "Prompt-cache TTL assumed until a model switch reports the real one: 5m or 1h",
+      "default": "1h",
+      "options": [
+        "5m",
+        "1h"
+      ]
+    },
+    "pingLeadSeconds": {
+      "title": "Ping lead (seconds)",
+      "type": "number",
+      "description": "Keep-warm pings Claude this many seconds before the cache would go cold",
+      "default": 90
+    },
+    "maxPings": {
+      "title": "Max pings",
+      "type": "number",
+      "description": "Hard cap: keep-warm switches itself off after this many pings, whatever time is left",
+      "default": 100
+    },
+    "holdColdSend": {
+      "title": "Hold a cold send once",
+      "type": "boolean",
+      "description": "When the cache has gone cold, hold your next message once and show what re-caching costs",
+      "default": true
+    },
+    "payKeepWarmHours": {
+      "title": "Pay and send: keep-warm hours",
+      "type": "number",
+      "description": "How long \"Pay and send\" on the cache tax card switches keep-warm on for",
+      "default": 3
+    },
+    "inputUsdPerMillion": {
+      "title": "Input price override ($/M tokens)",
+      "type": "number",
+      "description": "Used for the re-cache estimate instead of the built-in list price for the model; 0 = automatic",
+      "default": 0
+    }
+  },
+  "license": "MIT"
+}
