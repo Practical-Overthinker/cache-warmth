@@ -26,7 +26,7 @@ These are the Claude desktop app with the band at full width, in dark mode. If y
 
 - **Claude Code version.** Built and tested on Claude Code 2.1.331. An older app may skip parts it does not know (icons, text sizes, the ring) or draw them plainly. Update the desktop app first.
 - **Desktop app vs terminal.** The flame, snowflake and context ring are drawn as images only in the desktop app. The terminal shows ● ◐ ✻ and a quarter-circle glyph instead, and its buttons look like `[ Keep warm ]`.
-- **Band width.** With 90 columns or more the four tiles sit in one row. Narrower (a side panel open, a small window) they form a 2×2 grid. The side pane (`/cache-warm`) stacks them.
+- **Band width.** With 70 columns or more the four tiles sit in one row. Narrower (a side panel open, a small window) they form a 2×2 grid. The side pane (`/cache-warm`) stacks them.
 - **Light mode.** The amber, green and red are fixed colours, so they read a little differently on a light background.
 - **The ring's colour** follows how full the chat is: green with room to spare, pale amber at half full, amber at 70%, red from 85%.
 - **The keep-warm pill** reads *Keep warm* until you switch it on, then *✓ Kept warm till HH:MM* in amber.
